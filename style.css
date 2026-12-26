@@ -30,6 +30,17 @@
   font-display: swap;
 }
 
+:root {
+  --white: hsl(0, 0%, 100%);
+  --stone-100: hsl(30, 54%, 90%);
+  --stone-150: hsl(30, 18%, 87%);
+  --stone-600: hsl(30, 10%, 34%);
+  --stone-900: hsl(24, 5%, 18%);
+  --brown-800: hsl(14, 45%, 36%);
+  --rose-800: hsl(332, 51%, 32%);
+  --rose-50: hsl(330, 100%, 98%);
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -37,73 +48,74 @@
 }
 
 body {
-  background-color: hsl(30, 54%, 90%);
-  color: hsl(30, 10%, 34%);
+  background-color: var(--stone-100);
+  color: var(--stone-600);
   font-family: "Outfit", sans-serif;
-  font-size: 16px;
+  font-size: 1rem;
   line-height: 1.5;
-  padding: 120px 24px;
+  padding: 7.5rem 1.5rem;
 }
 
 .card {
-  max-width: 736px;
+  max-width: 46rem;
   margin: 0 auto;
-  background-color: hsl(0, 0%, 100%);
-  border-radius: 24px;
-  padding: 40px;
+  background-color: var(--white);
+  border-radius: 1.5rem;
+  padding: 2.5rem;
 }
 
 .recipe-img {
   display: block;
   width: 100%;
-  border-radius: 12px;
-  margin-bottom: 40px;
+  height: auto;
+  border-radius: 0.75rem;
+  margin-bottom: 2.5rem;
 }
 
 h1 {
   font-family: "Young Serif", serif;
-  font-size: 40px;
+  font-size: 2.5rem;
   font-weight: 400;
   line-height: 1;
-  color: hsl(24, 5%, 18%);
-  margin-bottom: 24px;
+  color: var(--stone-900);
+  margin-bottom: 1.5rem;
 }
 
 h2 {
   font-family: "Young Serif", serif;
-  font-size: 28px;
+  font-size: 1.75rem;
   font-weight: 400;
   line-height: 1;
-  color: hsl(14, 45%, 36%);
-  margin-bottom: 24px;
+  color: var(--brown-800);
+  margin-bottom: 1.5rem;
 }
 
 .intro {
-  margin-bottom: 32px;
+  margin-bottom: 2rem;
 }
 
 .prep-box {
-  background-color: hsl(330, 100%, 98%);
-  border-radius: 12px;
-  padding: 28px;
-  margin-bottom: 32px;
+  background-color: var(--rose-50);
+  border-radius: 0.75rem;
+  padding: 1.75rem;
+  margin-bottom: 2rem;
 }
 
 .prep-box h2 {
   font-family: "Outfit", sans-serif;
-  font-size: 20px;
+  font-size: 1.25rem;
   font-weight: 600;
-  color: hsl(332, 51%, 32%);
-  margin-bottom: 16px;
+  color: var(--rose-800);
+  margin-bottom: 1rem;
 }
 
 .prep-box ul {
-  padding-left: 24px;
+  padding-left: 1.5rem;
 }
 
 .prep-box li {
-  padding-left: 16px;
-  margin-bottom: 8px;
+  padding-left: 1rem;
+  margin-bottom: 0.5rem;
 }
 
 .prep-box li:last-child {
@@ -111,25 +123,25 @@ h2 {
 }
 
 .prep-box li::marker {
-  color: hsl(332, 51%, 32%);
-  font-size: 12px;
+  color: var(--rose-800);
+  font-size: 0.75rem;
 }
 
 .section {
-  padding-bottom: 32px;
-  margin-bottom: 32px;
-  border-bottom: 1px solid hsl(30, 18%, 87%);
+  padding-bottom: 2rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--stone-150);
 }
 
 .ingredients-list,
 .instructions-list {
-  padding-left: 24px;
+  padding-left: 1.5rem;
 }
 
 .ingredients-list li,
 .instructions-list li {
-  padding-left: 16px;
-  margin-bottom: 8px;
+  padding-left: 1rem;
+  margin-bottom: 0.5rem;
 }
 
 .ingredients-list li:last-child,
@@ -138,17 +150,17 @@ h2 {
 }
 
 .ingredients-list li::marker {
-  color: hsl(14, 45%, 36%);
-  font-size: 12px;
+  color: var(--brown-800);
+  font-size: 0.75rem;
 }
 
 .instructions-list li::marker {
-  color: hsl(14, 45%, 36%);
+  color: var(--brown-800);
   font-weight: 700;
 }
 
 .nutrition p {
-  margin-bottom: 12px;
+  margin-bottom: 0.75rem;
 }
 
 .nutrition-table {
@@ -156,31 +168,35 @@ h2 {
   border-collapse: collapse;
 }
 
+.nutrition-table th,
 .nutrition-table td {
-  padding: 12px 0;
-  border-bottom: 1px solid hsl(30, 18%, 87%);
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--stone-150);
 }
 
-.nutrition-table td:first-child {
+.nutrition-table th {
   width: 50%;
-  padding-left: 32px;
+  font-weight: 400;
+  text-align: left;
+  padding-left: 2rem;
 }
 
 .nutrition-table .value {
   font-weight: 700;
-  color: hsl(14, 45%, 36%);
-  padding-left: 8px;
-  padding-right: 32px;
+  color: var(--brown-800);
+  padding-left: 0.5rem;
+  padding-right: 2rem;
 }
 
+.nutrition-table tr:last-child th,
 .nutrition-table tr:last-child td {
   border-bottom: none;
   padding-bottom: 0;
 }
 
-@media (max-width: 650px) {
+@media (max-width: 40.625rem) {
   body {
-    background-color: hsl(0, 0%, 100%);
+    background-color: var(--white);
     padding: 0;
   }
 
@@ -196,24 +212,23 @@ h2 {
   }
 
   .content {
-    padding: 40px 32px;
+    padding: 2.5rem 2rem;
   }
 
   h1 {
-    font-size: 36px;
+    font-size: 2.25rem;
     line-height: 1.05;
   }
 
   .prep-box {
-    padding: 24px;
+    padding: 1.5rem;
   }
 
-  .nutrition-table td:first-child {
-    padding-left: 24px;
+  .nutrition-table th {
+    padding-left: 1.5rem;
   }
 
   .nutrition-table .value {
-    padding-right: 24px;
+    padding-right: 1.5rem;
   }
 }
-
