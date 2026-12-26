@@ -4,6 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple and responsive omelette recipe page with ingredients, step-by-step instructions, and nutrition details.">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
   <title>Simple Omelette Recipe</title>
   <link rel="stylesheet" href="style.css">
@@ -11,7 +12,7 @@
 
 <body>
   <main class="card">
-    <img class="recipe-img" src="./assets/images/image-omelette.jpeg" alt="Omelette filled with greens and herbs on a ceramic plate">
+    <img class="recipe-img" src="./assets/images/image-omelette.jpeg" alt="Omelette filled with greens and herbs on a ceramic plate" width="1312" height="600">
 
     <div class="content">
       <h1>Simple Omelette Recipe</h1>
@@ -19,8 +20,8 @@
         An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked to perfection, optionally filled with your choice of cheese, vegetables, or meats.
       </p>
 
-      <section class="prep-box">
-        <h2>Preparation time</h2>
+      <section class="prep-box" aria-labelledby="prep-heading">
+        <h2 id="prep-heading">Preparation time</h2>
         <ul>
           <li><strong>Total:</strong> Approximately 10 minutes</li>
           <li><strong>Preparation:</strong> 5 minutes</li>
@@ -28,8 +29,8 @@
         </ul>
       </section>
 
-      <section class="section">
-        <h2>Ingredients</h2>
+      <section class="section" aria-labelledby="ingredients-heading">
+        <h2 id="ingredients-heading">Ingredients</h2>
         <ul class="ingredients-list">
           <li>2-3 large eggs</li>
           <li>Salt, to taste</li>
@@ -39,8 +40,8 @@
         </ul>
       </section>
 
-      <section class="section">
-        <h2>Instructions</h2>
+      <section class="section" aria-labelledby="instructions-heading">
+        <h2 id="instructions-heading">Instructions</h2>
         <ol class="instructions-list">
           <li><strong>Beat the eggs:</strong> In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed. You can add a tablespoon of water or milk for a fluffier texture.</li>
           <li><strong>Heat the pan:</strong> Place a non-stick frying pan over medium heat and add butter or oil.</li>
@@ -51,25 +52,25 @@
         </ol>
       </section>
 
-      <section class="nutrition">
-        <h2>Nutrition</h2>
-        <p>The table below shows nutritional values per serving without the additional fillings.</p>
-        <table class="nutrition-table">
+      <section class="nutrition" aria-labelledby="nutrition-heading">
+        <h2 id="nutrition-heading">Nutrition</h2>
+        <p id="nutrition-desc">The table below shows nutritional values per serving without the additional fillings.</p>
+        <table class="nutrition-table" aria-describedby="nutrition-desc">
           <tbody>
             <tr>
-              <td>Calories</td>
+              <th scope="row">Calories</th>
               <td class="value">277kcal</td>
             </tr>
             <tr>
-              <td>Carbs</td>
+              <th scope="row">Carbs</th>
               <td class="value">0g</td>
             </tr>
             <tr>
-              <td>Protein</td>
+              <th scope="row">Protein</th>
               <td class="value">20g</td>
             </tr>
             <tr>
-              <td>Fat</td>
+              <th scope="row">Fat</th>
               <td class="value">22g</td>
             </tr>
           </tbody>
