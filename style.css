@@ -1,0 +1,219 @@
+@font-face {
+  font-family: "Young Serif";
+  src: url("./assets/fonts/young-serif/YoungSerif-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/outfit/static/Outfit-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/outfit/static/Outfit-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/outfit/static/Outfit-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(30, 54%, 90%);
+  color: hsl(30, 10%, 34%);
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  padding: 120px 24px;
+}
+
+.card {
+  max-width: 736px;
+  margin: 0 auto;
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 24px;
+  padding: 40px;
+}
+
+.recipe-img {
+  display: block;
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 40px;
+}
+
+h1 {
+  font-family: "Young Serif", serif;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1;
+  color: hsl(24, 5%, 18%);
+  margin-bottom: 24px;
+}
+
+h2 {
+  font-family: "Young Serif", serif;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1;
+  color: hsl(14, 45%, 36%);
+  margin-bottom: 24px;
+}
+
+.intro {
+  margin-bottom: 32px;
+}
+
+.prep-box {
+  background-color: hsl(330, 100%, 98%);
+  border-radius: 12px;
+  padding: 28px;
+  margin-bottom: 32px;
+}
+
+.prep-box h2 {
+  font-family: "Outfit", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: hsl(332, 51%, 32%);
+  margin-bottom: 16px;
+}
+
+.prep-box ul {
+  padding-left: 24px;
+}
+
+.prep-box li {
+  padding-left: 16px;
+  margin-bottom: 8px;
+}
+
+.prep-box li:last-child {
+  margin-bottom: 0;
+}
+
+.prep-box li::marker {
+  color: hsl(332, 51%, 32%);
+  font-size: 12px;
+}
+
+.section {
+  padding-bottom: 32px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.ingredients-list,
+.instructions-list {
+  padding-left: 24px;
+}
+
+.ingredients-list li,
+.instructions-list li {
+  padding-left: 16px;
+  margin-bottom: 8px;
+}
+
+.ingredients-list li:last-child,
+.instructions-list li:last-child {
+  margin-bottom: 0;
+}
+
+.ingredients-list li::marker {
+  color: hsl(14, 45%, 36%);
+  font-size: 12px;
+}
+
+.instructions-list li::marker {
+  color: hsl(14, 45%, 36%);
+  font-weight: 700;
+}
+
+.nutrition p {
+  margin-bottom: 12px;
+}
+
+.nutrition-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.nutrition-table td {
+  padding: 12px 0;
+  border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.nutrition-table td:first-child {
+  width: 50%;
+  padding-left: 32px;
+}
+
+.nutrition-table .value {
+  font-weight: 700;
+  color: hsl(14, 45%, 36%);
+  padding-left: 8px;
+  padding-right: 32px;
+}
+
+.nutrition-table tr:last-child td {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+@media (max-width: 650px) {
+  body {
+    background-color: hsl(0, 0%, 100%);
+    padding: 0;
+  }
+
+  .card {
+    max-width: 100%;
+    border-radius: 0;
+    padding: 0;
+  }
+
+  .recipe-img {
+    border-radius: 0;
+    margin-bottom: 0;
+  }
+
+  .content {
+    padding: 40px 32px;
+  }
+
+  h1 {
+    font-size: 36px;
+    line-height: 1.05;
+  }
+
+  .prep-box {
+    padding: 24px;
+  }
+
+  .nutrition-table td:first-child {
+    padding-left: 24px;
+  }
+
+  .nutrition-table .value {
+    padding-right: 24px;
+  }
+}
+
